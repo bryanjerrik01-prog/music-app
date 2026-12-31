@@ -1,0 +1,72 @@
+
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #121212;
+    color: white;
+}
+
+header {
+    background: #202020;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+h1 {
+    color: #1db954;
+}
+
+input {
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+}
+
+.container {
+    text-align: center;
+    padding: 25px;
+}
+
+.player {
+    background: #282828;
+    padding: 30px;
+    width: 300px;
+    margin: 30px auto;
+    border-radius: 15px;
+}
+
+.cover {
+    font-size: 80px;
+    background: #333;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.controls button {
+    background: #1db954;
+    border: none;
+    padding: 12px;
+    margin: 10px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.song {
+    background: #282828;
+    padding: 15px;
+    margin: 10px auto;
+    max-width: 400px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.song:hover {
+    background: #1db954;
+}
+
+#progress {
+    width: 100%;
+    margin-top: 20px;
+}

@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Music App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🎵 MusicWave</h1>
+        <input type="text" id="search"
+        placeholder="Search songs..." onkeyup="searchSong()">
+    </header>
+
+    <div class="container">
+
+        <h2>Welcome to MusicWave</h2>
+        <p>Listen to your favourite music anytime!</p>
+
+        <div class="player">
+            <div class="cover">🎧</div>
+
+            <h2 id="songName">Song 1</h2>
+            <p id="artist">Artist 1</p>
+
+            <audio id="audio"></audio>
+
+            <input type="range" id="progress"
+            value="0" min="0" max="100">
+
+            <div class="controls">
+                <button onclick="previousSong()">⏮</button>
+                <button onclick="playPause()" id="playBtn">▶</button>
+                <button onclick="nextSong()">⏭</button>
+            </div>
+        </div>
+
+        <h2>My Playlist</h2>
+
+        <div id="playlist">
+            <div class="song" onclick="selectSong(0)">
+                🎵 Song 1 - Artist 1
+            </div>
+
+            <div class="song" onclick="selectSong(1)">
+                🎵 Song 2 - Artist 2
+            </div>
+
+            <div class="song" onclick="selectSong(2)">
+                🎵 Song 3 - Artist 3
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
